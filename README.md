@@ -1,7 +1,8 @@
 🛍️ Customer Behavior Analysis
 
 📌 Project Overview
-<img src="Analysis_dashboard.png"width="100%">
+<img src="Analysis Dashboard.png"width="100%">
+
 The Customer Behavior Analysis project focuses on analyzing customer shopping patterns, purchasing behavior, product preferences, and subscription trends using Python, PostgreSQL, SQL, and Power BI.
 
 The objective is to transform raw customer data into meaningful business insights that help understand customer preferences, evaluate product performance, and support data-driven business decisions.
