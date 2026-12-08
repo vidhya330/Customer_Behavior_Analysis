@@ -137,5 +137,6 @@ It helped strengthen my practical knowledge of Python, SQL, PostgreSQL, and Powe
 ---
 
 Project Domain: Retail Analytics | Customer Behavior Analysis
+Project Link: https://app.powerbi.com/view?r=eyJrIjoiMzE0MzhjNzItOTJkZS00YTkzLWJkZDgtMDRhMGI2YWFjNWUxIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
 
 Developed by: Vidhya S
